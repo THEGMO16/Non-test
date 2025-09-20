@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio - รับจ้างเขียนโค้ด</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap');
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Inter', sans-serif;
+    }
+
+    body {
+      background: #f8f9fa;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(135deg, #0d6efd, #6610f2);
+      color: white;
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 2.8rem;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      opacity: 0.9;
+    }
+
+    nav {
+      background: white;
+      padding: 15px 20px;
+      text-align: center;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: #333;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #0d6efd;
+    }
+
+    section {
+      max-width: 1000px;
+      margin: 60px auto;
+      padding: 0 20px;
+    }
+
+    section h2 {
+      font-size: 2rem;
+      margin-bottom: 20px;
+      color: #0d6efd;
+    }
+
+    .about {
+      text-align: center;
+    }
+
+    .about img {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 20px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .skills {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+    }
+
+    .skill-card {
+      background: white;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+      text-align: center;
+      transition: 0.3s;
+    }
+
+    .skill-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+    }
+
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+
+    .project-card {
+      background: white;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+      transition: 0.3s;
+    }
+
+    .project-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+    }
+
+    .project-card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+
+    .project-card div {
+      padding: 15px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      background: #212529;
+      color: white;
+      margin-top: 50px;
+    }
+
+    .contact a {
+      display: inline-block;
+      margin: 10px;
+      text-decoration: none;
+      background: #0d6efd;
+      color: white;
+      padding: 10px 20px;
+      border-radius: 8px;
+      transition: 0.3s;
+    }
+
+    .contact a:hover {
+      background: #084298;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>สวัสดีครับ ผมคือ มงคลชัย ช่วงโชติ</h1>
+    <p>รับจ้างเขียนโค้ด | Web Developer | Programmer</p>
+  </header>
+
+  <nav>
+    <a href="#about">เกี่ยวกับฉัน</a>
+    <a href="#skills">ทักษะ</a>
+    <a href="#projects">ผลงาน</a>
+    <a href="#contact">ติดต่อ</a>
+  </nav>
+
+  <section id="about" class="about">
+    <img src="https://scontent.fbkk22-6.fna.fbcdn.net/v/t51.75761-15/469117085_18174799957312972_4184430736106564635_n.jpg?_nc_cat=104&ccb=1-7&_nc_sid=127cfc&_nc_eui2=AeG5ZehOuhHD085n379RfEOcM9eP-GkIiFYz14_4aQiIVr60Lgg8gs-IHyKgSxtMs6rham-lbAR6_U6HeNZXSq3m&_nc_ohc=81Sl8yMPaYwQ7kNvwFvo6T-&_nc_oc=Adm665lcs4snYiL1GxS1onBQ8QnDCNfWEvothhe44K7gfTrm6UMnCZlFjRddMK0l6pQ&_nc_zt=23&_nc_ht=scontent.fbkk22-6.fna&_nc_gid=6AWdiJIg3mJ0qajX0dy-fQ&oh=00_AfYnMi9sR_WWvwNq4tVuBP28e1Pt-e1ZpuZkA1RoE5mAcA&oe=68D479BD" alt="profile">
+    <h2>เกี่ยวกับฉัน</h2>
+    <p>ผมเป็นนักพัฒนาเว็บไซต์ที่เชี่ยวชาญการเขียนโค้ดด้วย HTML, CSS, JavaScript และ Python  
+       สามารถพัฒนาเว็บไซต์และระบบที่มีประสิทธิภาพ ตอบโจทย์ธุรกิจ และใช้งานได้จริง</p>
+  </section>
+
+  <section id="skills">
+    <h2>ทักษะ</h2>
+    <div class="skills">
+      <div class="skill-card">HTML / CSS / JavaScript</div>
+      <div class="skill-card">Python / Django / Flask</div>
+      <div class="skill-card">React / Node.js</div>
+      <div class="skill-card">SQL / NoSQL Database</div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>ผลงาน</h2>
+    <div class="projects">
+      <div class="project-card">
+        <img src="https://via.placeholder.com/400x200" alt="project1">
+        <div>
+          <h3>เว็บไซต์ร้านค้าออนไลน์</h3>
+          <p>พัฒนาเว็บ E-Commerce ที่รองรับการสั่งซื้อสินค้าและชำระเงินออนไลน์</p>
+        </div>
+      </div>
+      <div class="project-card">
+        <img src="https://via.placeholder.com/400x200" alt="project2">
+        <div>
+          <h3>ระบบจัดการข้อมูล</h3>
+          <p>ทำระบบจัดเก็บและแสดงผลข้อมูลด้วย Python + Django</p>
+        </div>
+      </div>
+      <div class="project-card">
+        <img src="https://via.placeholder.com/400x200" alt="project3">
+        <div>
+          <h3>Landing Page</h3>
+          <p>ออกแบบเว็บไซต์นำเสนอสินค้า/บริการให้ดูน่าสนใจทันสมัย</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>ติดต่อ</h2>
+    <p>หากสนใจร่วมงานสามารถติดต่อได้ตามช่องทางด้านล่าง</p>
+    <a href="https://web.facebook.com/non.chuongchot">Facebook</a>
+    <a href="https://github.com/yourgithub" target="_blank">GitHub</a>
+    <a href="https://www.linkedin.com/in/yourlinkedin" target="_blank">LinkedIn</a>
+  </section>
+
+  <footer>
+    <p>© 2025 [ชื่อของคุณ] | รับจ้างเขียนโค้ด</p>
+  </footer>
+
+</body>
+</html>
